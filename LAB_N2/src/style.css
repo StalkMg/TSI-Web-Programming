@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter Variable", sans-serif;
+  @apply bg-slate-50 text-slate-900;
+}
+
+.wrap { @apply mx-auto max-w-3xl px-4 sm:px-6; }
+button { cursor: pointer; }
+:focus-visible { @apply outline-2 outline-offset-2 outline-teal-600; }
